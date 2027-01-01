@@ -1,0 +1,76 @@
+; ------------------------------------------------------------------------
+; All colours live here; PAL60 is the same program with this table swapped.
+; ------------------------------------------------------------------------
+        ifconst PAL60
+cBLACK  = $00
+cWHITE  = $0E
+cGREY   = $06
+cLGREY  = $0A
+cRGH0   = $52           ; rough, near to far
+cRGH1   = $54
+cRGH2   = $54
+cRGH3   = $56
+cRGH4   = $58
+cFWY0   = $58
+cFWY1   = $5A
+cGRN0   = $5A
+cGRN1   = $5C
+cWAT0   = $B2
+cWAT1   = $B4
+cWAT2   = $B6
+cSND0   = $2A
+cSND1   = $2C
+cTREE0  = $50
+cTREE1  = $52
+cTREE2  = $54
+cFLAG   = $64
+cGOLD   = $2A
+cRED    = $64
+cSKY    = $B0
+cSKYH   = $9C
+cSKIN   = $4A
+cSHOE   = $22
+cCLOUD  = $0E
+cTEXT   = $9C
+cPINK   = $4A
+cMETER  = $02
+cBLUE   = $B4
+cRED2   = $66
+cBLUE2  = $BA
+        else
+cBLACK  = $00
+cWHITE  = $0E
+cGREY   = $06
+cLGREY  = $0A
+cRGH0   = $C2
+cRGH1   = $C4
+cRGH2   = $C4
+cRGH3   = $C6
+cRGH4   = $C8
+cFWY0   = $C8
+cFWY1   = $CA
+cGRN0   = $CA
+cGRN1   = $CC
+cWAT0   = $92
+cWAT1   = $94
+cWAT2   = $96
+cSND0   = $FA
+cSND1   = $FC
+cTREE0  = $C0
+cTREE1  = $C2
+cTREE2  = $C4
+cFLAG   = $44
+cGOLD   = $1A
+cRED    = $44
+cSKY    = $90
+cSKYH   = $AE
+cSKIN   = $3A
+cSHOE   = $F2
+cCLOUD  = $0E
+cTEXT   = $9C
+cPINK   = $3C
+cMETER  = $02
+cBLUE   = $84
+cRED2   = $4A
+cBLUE2  = $8A
+        endif

@@ -1,0 +1,6 @@
+# For the artwork, manual, trailer and tests.  The ROMs need only Python 3 with numpy, and dasm.
+numpy
+scipy
+pillow
+reportlab
+pymupdf
